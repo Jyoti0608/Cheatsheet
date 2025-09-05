@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Devlopment Cheatsheet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="prism.css">
+    <script src="prism.js"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <img src="logo.jpg" alt="">
+        </div>
+        <div class="heading">
+            This is Web Development CheatSheet!
+        </div>
+    </nav>
+    <div class="container">
+        <ol>
+            <li>
+                HTML Boilerplate
+                <pre><code class="language-html">&lt!DOCTYPE html&gt
+&lthtml lang="en"&gt
+&lthead&gt
+&ltmeta charset="UTF-8"&gt
+&ltmeta name="viewport" content="width=device-width, initial-scale=1.0"&gt
+&lttitle&gtDocument&lt/title&gt
+&lt/head&gt
+&ltbody&gt
+    
+&lt/body&gt
+&lt/html&gt</code></pre>
+            </li>
+            <li>Unorederd list
+                <pre><code class="language-html">&ltul type="square"&gt
+    &ltli&gtPen&lt/li&gt
+    &ltli&gtPencil&lt/li&gt
+    &ltli&gtEraser&lt/li&gt
+&lt/ul&gt</code></pre>
+            </li>
+            <li>Orederd list
+                <pre><code class="language-html">&ltol type="A" start="3"&gt
+    &ltli&gtPen&lt/li&gt
+    &ltli&gtPencil&lt/li&gt
+&lt/ol&gt</code></pre>
+            </li>
+            <li>Defination list
+                <pre><code class="language-html">&lth1&gtHTML Definition List&lt/h1&gt
+&ltdl&gt
+    &ltdt&gtHTML&lt/dt&gt
+    &ltdd&gtHyperText Markup Language: The standard language for creating web pages.&lt/dd&gt
+
+    &ltdt&gtCSS&lt/dt&gt
+    &ltdd&gtCascading Style Sheets: A stylesheet language used for describing the look and formatting of a document written in HTML.&lt/dd&gt
+
+    &ltdt&gtJavaScript&lt/dt&gt
+    &ltdd&gtA programming language commonly used in web development to add interactive features.&lt/dd&gt
+&lt/dl&gt</code></pre>
+            </li>
+            <li>Basic structure of table
+                <pre><code class="language-html">&lttable&gt
+  &lttr&gt
+    &ltth&gtName&lt/th&gt
+    &ltth&gtAge&lt/th&gt
+  &lt/tr&gt
+  &lttr&gt
+    &lttd&gtHarry&lt/td&gt
+    &lttd&gt100&lt/td&gt
+  &lt/tr&gt
+&lt/table&gt</code></pre>
+            </li>
+            <li>Colspan
+                <pre><code class="language-html">&lttable border="1"&gt
+  &lttr&gt
+    &lttd colspan="2"&gtMerged Columns&lt/td&gt
+  &lt/tr&gt
+  &lttr&gt
+    &lttd&gtColumn 1&lt/td&gt
+    &lttd&gtColumn 2&lt/td&gt
+  &lt/tr&gt
+&lt/table&gt</code></pre>
+            </li>
+            <li>Rowspan
+                <pre><code class="language-html">&lttable border="1"&gt
+  &lttr&gt
+    &lttd&gtRow 1, Column 1&lt/td&gt
+    &lttd rowspan="2"&gtMerged Rows&lt/td&gt
+  &lt/tr&gt
+  &lttr&gt
+    &lttd&gtRow 2, Column 1&lt/td&gt
+  &lt/tr&gt
+&lt/table&gt</code></pre>
+            </li>
+            <li>Forms
+                <pre><code class="language-html">&ltform action="/submit" method="post"&gt
+    &lt!-- Text input for username --&gt
+    &ltlabel for="username"&gtUsername:&lt/label&gt
+    &ltinput type="text" id="username" name="username" required&gt
+    &ltbr&gt&ltbr&gt
+
+    &lt!-- Password input --&gt
+    &ltlabel for="password"&gtPassword:&lt/label&gt
+    &ltinput type="password" id="password" name="password" required&gt
+    &ltbr&gt&ltbr&gt
+
+    &lt!-- Radio buttons for gender --&gt
+    &ltlabel&gtGender:&lt/label&gt
+    &ltinput type="radio" id="male" name="gender" value="male"&gt
+    &ltlabel for="male"&gtMale&lt/label&gt
+    &ltinput type="radio" id="female" name="gender" value="female"&gt
+    &ltlabel for="female"&gtFemale&lt/label&gt
+    &ltbr&gt&ltbr&gt
+
+    &lt!-- Submit button --&gt
+    &ltinput type="submit" value="Submit"&gt
+&lt/form&gt</code></pre>
+            </li>
+            <li>Text Input
+                <pre><code class="language-html">&ltinput type="text" name="username" placeholder="Enter your username"&gt</code></pre>
+            </li>
+            <li>Password Input
+                <pre><code class="language-html">&ltinput type="password" name="password" placeholder="Enter your password"&gt</code></pre>
+            </li>
+            <li>Radio Button
+                <pre><code class="language-html">&ltinput type="radio" id="male" name="gender" value="male"&gt
+&ltlabel for="male"&gtMale&lt/label&gt
+&ltinput type="radio" id="female" name="gender" value="female"&gt
+&ltlabel for="female"&gtFemale&lt/label&gt</code></pre>
+            </li>
+            <li>Checkbox
+                <pre><code class="language-html">&ltinput type="checkbox" id="subscribe" name="subscribe" value="yes"&gt
+&ltlabel for="subscribe"&gtSubscribe to newsletter&lt/label&gt</code></pre>
+            </li>
+            <li>
+                Variable Decleration
+                <pre><code class="language-js">var a = 1;</code></pre>
+            </li>
+        </ol>
+    </div>
+</body>
+
+</html>
